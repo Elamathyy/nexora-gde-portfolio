@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora-GDE | Team Portfolio</title>
+    <meta name="description" content="Portfolio of Team Nexora-GDE, building AI solutions for real-world problems.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">Nexora-GDE</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <section id="home" class="hero">
+        <div class="container hero-content fade-in">
+            <h1 class="hero-title">Nexora-<span class="gradient-text">GDE</span></h1>
+            <h2 class="hero-subtitle">B.Tech Artificial Intelligence and Data Science</h2>
+            <p class="college-name">SRM Madurai College for Engineering and Technology</p>
+            <p class="tagline"><i>"Building AI solutions for real-world problems."</i></p>
+            <a href="#team" class="btn primary-btn">Meet the Team</a>
+        </div>
+    </section>
+
+    <!-- Section 2: Team Members -->
+    <section id="team" class="team-section section-padding">
+        <div class="container">
+            <h2 class="section-title fade-in">Our <span class="gradient-text">Team</span></h2>
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="profile-card glass-card fade-in">
+                    <div class="card-glow"></div>
+                    <div class="profile-info">
+                        <h3>E. Elamathy</h3>
+                        <p class="role">AI Developer & Team Lead</p>
+                        <div class="skills">
+                            <span class="skill-badge">Python</span>
+                            <span class="skill-badge">Machine Learning</span>
+                            <span class="skill-badge">Web Development</span>
+                        </div>
+                        <p class="goal">"To solve real-world problems using AI."</p>
+                        <div class="member-links">
+                            <a href="https://github.com/Elamathyy" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="mailto:e.elamathyy@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="profile-card glass-card fade-in">
+                    <div class="card-glow"></div>
+                    <div class="profile-info">
+                        <h3>S R Gayathri</h3>
+                        <p class="role">Backend & AI Developer</p>
+                        <div class="skills">
+                            <span class="skill-badge">Python</span>
+                            <span class="skill-badge">Data Analysis</span>
+                            <span class="skill-badge">Problem Solving</span>
+                        </div>
+                        <p class="goal">"To solve real-world problems using AI."</p>
+                        <div class="member-links">
+                            <a href="https://github.com/gayatxri" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="mailto:srgayathri0519@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Team Vision -->
+    <section id="vision" class="vision-section section-padding">
+        <div class="container">
+            <h2 class="section-title fade-in">Our <span class="gradient-text">Vision</span></h2>
+            <div class="vision-grid">
+                <div class="vision-card glass-card fade-in">
+                    <div class="vision-icon"><i class="fas fa-globe-americas"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>We aim to solve real-world problems using Artificial Intelligence by developing smart, scalable, and impactful solutions in areas like healthcare, education, and automation.</p>
+                </div>
+                <div class="vision-card glass-card fade-in">
+                    <div class="vision-icon"><i class="fas fa-users"></i></div>
+                    <h3>Why We Formed This Team</h3>
+                    <p>We formed Nexora-GDE to combine our skills, learn together, and build innovative AI projects that create meaningful change in society.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Contact -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In <span class="gradient-text">Touch</span></h2>
+            <div class="contact-grid">
+                <div class="contact-form-container glass-card fade-in">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info fade-in">
+                    <div class="info-card glass-card">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out to any of our team members directly.</p>
+                        
+                        <div class="member-contact">
+                            <h4>E. Elamathy</h4>
+                            <a href="mailto:e.elamathyy@gmail.com"><i class="fas fa-envelope"></i> e.elamathyy@gmail.com</a>
+                            <a href="https://github.com/Elamathyy" target="_blank"><i class="fab fa-github"></i> github.com/Elamathyy</a>
+                        </div>
+                        
+                        <div class="member-contact">
+                            <h4>S R Gayathri</h4>
+                            <a href="mailto:srgayathri0519@gmail.com"><i class="fas fa-envelope"></i> srgayathri0519@gmail.com</a>
+                            <a href="https://github.com/gayatxri" target="_blank"><i class="fab fa-github"></i> github.com/gayatxri</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Footer -->
+    <footer>
+        <div class="container">
+            <p>Built by Team <span class="gradient-text">Nexora-GDE</span></p>
+            <p class="copyright">&copy; <span id="current-year"></span> All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
